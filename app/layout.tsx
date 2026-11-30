@@ -7,6 +7,9 @@ import ScrollReveal from "@/components/ScrollReveal";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://go-group-consul.vercel.app"),
+  verification: {
+    google: "8Bn35LXkRYr1uF3DA1C2qK_yuZdMAnv1lRLv_isOGkk",
+  },
   title: "GO GROUP | 経営と福祉の本質を問う",
   description:
     "放課後等デイサービス・児童発達支援・経営コンサルティング。GO GROUPは静岡県で4施設を運営しながら、福祉経営の本質を追求しています。",
